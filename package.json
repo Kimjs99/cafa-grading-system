@@ -1,0 +1,35 @@
+{
+  "name": "cafa-grading-system",
+  "version": "1.0.0",
+  "description": "대용량 데이터셋을 처리하는 CAFA 기반 자동 채점 시스템",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "migrate": "knex migrate:latest",
+    "seed": "knex seed:run"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "dotenv": "^16.3.1",
+    "@anthropic-ai/sdk": "^0.20.0",
+    "pg": "^8.11.3",
+    "knex": "^2.5.1",
+    "redis": "^4.6.8",
+    "bull": "^4.11.3",
+    "nodemailer": "^6.9.4",
+    "googleapis": "^126.0.1",
+    "joi": "^17.9.2",
+    "winston": "^3.10.0",
+    "compression": "^1.7.4",
+    "rate-limiter-flexible": "^2.4.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.6.2",
+    "supertest": "^6.3.3"
+  }
+}
